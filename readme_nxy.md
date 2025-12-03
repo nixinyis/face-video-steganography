@@ -1,0 +1,11 @@
+直接运行video1.py即可
+
+sercet视频放在secret_video目录下
+cover视频放在cover_video目录下
+可以在video1.py的22行直接更换目录
+
+只要保证cover视频分解的图片数大于sercet就行（推荐30min,fps30,480p的视频）
+
+
+运行结果在video目录下，sercet-rev即为所需
+输出的视频是1024*1024的所以画面看起来小了
